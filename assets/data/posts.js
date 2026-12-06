@@ -1,1 +1,2 @@
-window.STEM_POSTS = window.STEM_POSTS || [];
+/* Daily Sprint posts, newest first. Fields: title, date, tag, body. */
+window.STEM_POSTS = [];
